@@ -1,6 +1,6 @@
 {
   "name": "Anivio Manga Plugins",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Manga reader providers for Anivio.",
   "scrapers": [
     {
@@ -80,6 +80,36 @@
       "version": "1.0.0",
       "filename": "flamecomics.js",
       "logo": "https://flamecomics.xyz/favicon.ico",
+      "manga": true,
+      "enabled": true
+    },
+    {
+      "id": "mangakatana",
+      "name": "MangaKatana",
+      "description": "MangaKatana manga & manhwa aggregator with full chapter archives and direct CDN pages.",
+      "version": "1.0.0",
+      "filename": "mangakatana.js",
+      "logo": "https://mangakatana.com/favicon.ico",
+      "manga": true,
+      "enabled": true
+    },
+    {
+      "id": "fanfox",
+      "name": "FanFox (MangaFox)",
+      "description": "FanFox / MangaFox classic manga archive with fast compressed JPEG page extraction.",
+      "version": "1.0.0",
+      "filename": "fanfox.js",
+      "logo": "https://fanfox.net/favicon.ico",
+      "manga": true,
+      "enabled": true
+    },
+    {
+      "id": "demonicscans",
+      "name": "Demonic Scans",
+      "description": "Demonic Scans manhwa & manhua aggregator with fast WebP/PNG CDN pages.",
+      "version": "1.0.0",
+      "filename": "demonicscans.js",
+      "logo": "https://demonicscans.org/favicon.ico",
       "manga": true,
       "enabled": true
     }

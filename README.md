@@ -19,6 +19,9 @@ All plugins run inside Anivio's **QuickJS** runtime (single-file, native
 | **MangaTaro** | `mangataro.js` | Custom | Direct REST API: `/auth/search` → token-hashed `/auth/manga-chapters` → `/auth/chapter-content` WebP images |
 | **Asura Scans** | `asurascans.js` | Custom | Official REST API (`api.asurascans.com`): `/api/series` → `/chapters` → WebP pages |
 | **Flame Comics** | `flamecomics.js` | Custom | Next.js SSR `__NEXT_DATA__`: `/browse` → `/series/{id}` → `cdn.flamecomics.xyz` images |
+| **MangaKatana** | `mangakatana.js` | Custom | Search HTML → strict series chapter scan → `thzq` CDN image array |
+| **FanFox (MangaFox)** | `fanfox.js` | Custom | Classic catalog search → pure-ES5 Packer decoder (`newImgs`) → JPEG CDN pages |
+| **Demonic Scans** | `demonicscans.js` | Custom | `search.php` → series chapters → `imgholder` WebP/PNG CDN pages |
 
 ## Setup
 
