@@ -1,6 +1,6 @@
 {
   "name": "Anivio Manga Plugins",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Manga reader providers for Anivio.",
   "scrapers": [
     {
@@ -60,6 +60,26 @@
       "version": "1.0.0",
       "filename": "mangataro.js",
       "logo": "https://mangataro.org/content/themes/mangapeak/assets/img/favicon.png",
+      "manga": true,
+      "enabled": true
+    },
+    {
+      "id": "asurascans",
+      "name": "Asura Scans",
+      "description": "Asura Scans manhwa & webtoon reader via official REST API with fast WebP image delivery.",
+      "version": "1.0.0",
+      "filename": "asurascans.js",
+      "logo": "https://asurascans.com/images/logo.webp",
+      "manga": true,
+      "enabled": true
+    },
+    {
+      "id": "flamecomics",
+      "name": "Flame Comics",
+      "description": "Flame Comics high-quality manhwa & webtoon reader via Next.js SSR data and direct CDN images.",
+      "version": "1.0.0",
+      "filename": "flamecomics.js",
+      "logo": "https://flamecomics.xyz/favicon.ico",
       "manga": true,
       "enabled": true
     }

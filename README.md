@@ -17,6 +17,8 @@ All plugins run inside Anivio's **QuickJS** runtime (single-file, native
 | **WeebCentral** | `weebcentral.js` | `WeebCentral.kt` | HX search POST → `full-chapter-list` → `/images` endpoint |
 | **MangaBuddy** | `mangabuddy.js` | `MangaK.kt` | `api.mangak.io` JSON search/chapters → `__NEXT_DATA__` images |
 | **MangaTaro** | `mangataro.js` | Custom | Direct REST API: `/auth/search` → token-hashed `/auth/manga-chapters` → `/auth/chapter-content` WebP images |
+| **Asura Scans** | `asurascans.js` | Custom | Official REST API (`api.asurascans.com`): `/api/series` → `/chapters` → WebP pages |
+| **Flame Comics** | `flamecomics.js` | Custom | Next.js SSR `__NEXT_DATA__`: `/browse` → `/series/{id}` → `cdn.flamecomics.xyz` images |
 
 ## Setup
 
